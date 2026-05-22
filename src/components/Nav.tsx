@@ -30,7 +30,7 @@ const Nav: FC = () => {
                     </a>
                 </div>
                 <div className="link">
-                    <a href="mailto:limiajayi@gmail.com">
+                    <a href="mailto:temicodesjs@gmail.com">
                         <img src="email.svg" alt="An Email Logo" />
                     </a>
                 </div>
