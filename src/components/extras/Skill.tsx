@@ -20,8 +20,8 @@ const Skill = () => {
                 <div className="frameworks">
                     <ul>
                         <li>React</li>
-                        <li>Django</li>
-                        <li>Figma</li>
+                        <li>Azure Devops</li>
+                        <li>Docker</li>
                         <li>Git and Github</li>
                     </ul>
                 </div>
