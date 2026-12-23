@@ -1,0 +1,21 @@
+:root {
+    color-scheme: dark;
+    --bg: #242120;
+    --panel: #2b2726;
+    --fg: #d9dcc4;
+    --dim: #8f917f;
+    --accent: #ef5b48;
+    --sage: #c9d6b0;
+    --line: #4a403d;
+}
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+.main {
+    max-width: 640px;
+    margin: 48px auto;
+    padding: 0 16px;
+}

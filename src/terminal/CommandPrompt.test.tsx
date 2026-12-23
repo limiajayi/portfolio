@@ -18,7 +18,7 @@ describe("CommandPrompt", () => {
     it("typing '/' lists every command", async () => {
         const { user, input } = setup();
         await user.type(input, "/");
-        expect(screen.getAllByRole("option")).toHaveLength(COMMANDS);
+        expect(screen.getAllByRole("option")).toHaveLength(COMMANDS.length);
     });
 
     it("filters by prefix", async () => {
