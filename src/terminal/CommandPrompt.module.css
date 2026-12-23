@@ -1,0 +1,98 @@
+.prompt {
+    position: relative;
+}
+.row {
+    display: flex;
+    gap: 8px;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+}
+.chevron {
+    color: var(--accent);
+}
+.row input {
+    flex: 1;
+    background: none;
+    border: 0;
+    outline: 0;
+    color: inherit;
+    font: inherit;
+    caret-color: var(--accent);
+}
+.list {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 6px 0;
+    list-style: none;
+    background: var(--panel);
+    border-top: 1px solid var(--line);
+}
+.list li {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    padding: 1px 8px;
+    cursor: pointer;
+}
+.active {
+    color: var(--accent);
+}
+.description {
+    color: var(--dim);
+}
+.status {
+    min-height: 1.4em;
+    color: var(--dim);
+    font-size: 13px;
+}
+.prompt {
+    position: relative;
+}
+.row {
+    display: flex;
+    gap: 8px;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+}
+.chevron {
+    color: var(--accent);
+}
+.row input {
+    flex: 1;
+    background: none;
+    border: 0;
+    outline: 0;
+    color: inherit;
+    font: inherit;
+    caret-color: var(--accent);
+}
+.list {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 6px 0;
+    list-style: none;
+    background: var(--panel);
+    border-top: 1px solid var(--line);
+}
+.list li {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    padding: 1px 8px;
+    cursor: pointer;
+}
+.active {
+    color: var(--accent);
+}
+.description {
+    color: var(--dim);
+}
+.status {
+    min-height: 1.4em;
+    color: var(--dim);
+    font-size: 13px;
+}
