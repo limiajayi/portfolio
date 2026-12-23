@@ -74,7 +74,6 @@ export function CommandPrompt({ commands, onRun }: CommandPromptProps) {
             {open && (
                 <ul id={listId} role="listbox" className={styles.list}>
                     {matches.map((c, i) => (
-                        // biome-ignore lint/a11y/noNoninteractiveElementToInteractiveRole: li[role=option] inside role=listbox is the standard WAI-ARIA combobox pattern
                         <li
                             key={c.name}
                             id={`${listId}-${c.name}`}
