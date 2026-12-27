@@ -28,6 +28,18 @@ export type TabsAction =
 
 export const initialTabs: TabsState = { open: ["whoami"], active: "whoami" };
 
+export const TAB_LABELS: Record<TabId, string> = {
+    whoami: "whoami",
+    about: "About",
+    experience: "Experience",
+    projects: "Projects",
+    skills: "Skills",
+    fun: "Fun facts",
+    list100: "List 100",
+    contact: "Contact",
+    help: "Help",
+};
+
 export function tabsReducer(state: TabsState, action: TabsAction): TabsState {
     switch (action.type) {
         case "open":

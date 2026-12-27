@@ -1,4 +1,4 @@
-import { type KeyboardEvent, useId, useState } from "react";
+import { type KeyboardEvent, type Ref, useId, useState } from "react";
 // @ts-expect-error CSS modules are loaded by the bundler; their types may not be configured.
 import styles from "./CommandPrompt.module.css";
 import { type Command, filterCommands, findCommand } from "./commands";
@@ -6,9 +6,14 @@ import { type Command, filterCommands, findCommand } from "./commands";
 interface CommandPromptProps {
     commands: readonly Command[];
     onRun: (target: string) => void;
+    inputRef?: Ref<HTMLInputElement>;
 }
 
-export function CommandPrompt({ commands, onRun }: CommandPromptProps) {
+export function CommandPrompt({
+    commands,
+    onRun,
+    inputRef,
+}: CommandPromptProps) {
     const [value, setValue] = useState("");
     const [highlighted, setHighlighted] = useState(0);
     const [error, setError] = useState("");
@@ -99,9 +104,10 @@ export function CommandPrompt({ commands, onRun }: CommandPromptProps) {
             )}
             <div className={styles.row}>
                 <span aria-hidden="true" className={styles.chevron}>
-                    ❯
+                    {">"}
                 </span>
                 <input
+                    ref={inputRef}
                     role="combobox"
                     aria-label="Command prompt"
                     aria-expanded={open}
