@@ -33,7 +33,9 @@ export function useHashRoute(
 ) {
     const isFirstSync = useRef(true);
     const latestCallback = useRef(onRouteChange);
-    latestCallback.current = onRouteChange;
+    useEffect(() => {
+        latestCallback.current = onRouteChange;
+    });
 
     // URL to state: on back/forward buttons or someone editing the URL
     useEffect(() => {

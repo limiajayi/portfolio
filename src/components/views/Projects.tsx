@@ -47,7 +47,7 @@ export function Projects({ mode = "menu" }: { mode?: "menu" | "list" }) {
                 {p.links.map((l) => (
                     <span key={l.url} className={styles.text}>
                         {" "}
-                        {"["}
+                        {"[ "}
                         <a
                             className={styles.link}
                             href={l.url}
@@ -56,7 +56,7 @@ export function Projects({ mode = "menu" }: { mode?: "menu" | "list" }) {
                         >
                             {l.label}
                         </a>
-                        {"]"}
+                        {" ]"}
                     </span>
                 ))}
             </>

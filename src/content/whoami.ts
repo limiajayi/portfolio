@@ -2,9 +2,9 @@ export const whoami = {
     greeting: "Hi, I'm",
     name: "Temi",
     blurb: [
-        "[to be written]",
-        "IT'S CALLED THE MIDWEST",
-        "don't joke lad",
+        "[TODO: to be written]",
+        "Rhea Ripley is the best wrestler in the world - The Ripler",
+        "yea don't joke lad",
         "this one's rare!",
     ],
     photo: "/temi.jpg",
