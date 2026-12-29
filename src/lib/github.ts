@@ -16,7 +16,7 @@ export function toProjects(repos: GithubRepo[]): Project[] {
         .filter((r) => r.topics?.includes(PORTFOLIO_TOPIC) && !r.archived)
         .sort((a, b) => Date.parse(b.pushed_at) - Date.parse(a.pushed_at))
         .map((r) => ({
-            name: r.name,
+            name: r.name.replace(/-/g, " "),
             description: r.description ?? "",
             language: r.language,
             pushedAt: r.pushed_at,
