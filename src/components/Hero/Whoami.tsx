@@ -1,4 +1,4 @@
-import { whoami } from "../../content/whoami";
+import { chooseBlurb, whoami } from "../../content/whoami";
 import styles from "./Whoami.module.css";
 
 export function Whoami() {
@@ -16,7 +16,7 @@ export function Whoami() {
                     {whoami.greeting} <b>{whoami.name}</b>{" "}
                     <span className={styles.caret} aria-hidden="true"></span>
                 </h1>
-                <p>{whoami.blurb}</p>
+                <p>{chooseBlurb()}</p>
             </div>
         </section>
     );
