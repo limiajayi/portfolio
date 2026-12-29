@@ -1,4 +1,4 @@
 minimumReleaseAge: 10080
 allowBuilds:
-    esbuild: set this to true or false
+    esbuild: true
     lefthook: true
