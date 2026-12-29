@@ -34,7 +34,7 @@ export function TabBar({ open, active, onSelect, onClose }: TabBarProps) {
                         aria-label={`Close ${TAB_LABELS[id]}`}
                         onClick={() => onClose(id)}
                     >
-                        X
+                        x
                     </button>
                 </span>
             ))}
