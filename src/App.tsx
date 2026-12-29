@@ -1,9 +1,10 @@
 import styles from "./App.module.css";
+import { ArticleView } from "./components/ArticleView/ArticleView";
 import { TabBar } from "./components/TabBar/TabBar";
+import { TabView } from "./components/views/TabView";
 import { CommandPrompt } from "./terminal/CommandPrompt";
 import { COMMANDS } from "./terminal/commands";
 import { TerminalWindow } from "./terminal/TerminalWindow";
-import { TAB_LABELS } from "./terminal/tabs";
 import { useTerminal } from "./terminal/useTerminal";
 
 function App() {
@@ -21,10 +22,7 @@ function App() {
                     />
                     <section className={styles.screen}>
                         {tabs.active ? (
-                            <p>
-                                [step 2] the “{TAB_LABELS[tabs.active]}” view
-                                goes here
-                            </p>
+                            <TabView id={tabs.active} />
                         ) : (
                             <p className={styles.dim}>
                                 No tabs open. Press / and pick one.
@@ -46,7 +44,7 @@ function App() {
                 </>
             ) : (
                 <section className={styles.screen}>
-                    <p>[step 2] the article view goes here</p>
+                    <ArticleView />
                 </section>
             )}
         </TerminalWindow>
