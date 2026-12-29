@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-// @ts-expect-error CSS modules are loaded by the bundler; their types may not be configured.
 import styles from "./TerminalWindow.module.css";
 import type { View } from "./useTerminal";
 

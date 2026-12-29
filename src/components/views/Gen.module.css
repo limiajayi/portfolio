@@ -1,0 +1,48 @@
+.heading {
+    margin: 0 0 8px;
+    color: var(--accent);
+    font-size: 20px;
+}
+
+.sub {
+    margin: 16px 0 4px;
+    color: var(--sage);
+    font-size: 15px;
+}
+
+.dim {
+    color: var(--dim);
+}
+
+.text {
+    max-width: 60ch;
+    margin: 0 0 10px;
+}
+
+.row {
+    max-width: 60ch;
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--line);
+}
+
+.bullets {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.bullets li::marker {
+    color: var(--sage);
+}
+
+.tag {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 0 8px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.link {
+    color: var(--sage);
+}

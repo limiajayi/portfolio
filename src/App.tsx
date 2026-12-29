@@ -1,4 +1,3 @@
-// @ts-expect-error CSS modules are loaded by the bundler; their types may not be configured.
 import styles from "./App.module.css";
 import { TabBar } from "./components/TabBar/TabBar";
 import { CommandPrompt } from "./terminal/CommandPrompt";

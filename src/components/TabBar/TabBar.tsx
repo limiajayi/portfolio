@@ -1,5 +1,4 @@
 import { TAB_LABELS, type TabId } from "../../terminal/tabs";
-// @ts-expect-error CSS modules are loaded by the bundler; their types may not be configured.
 import styles from "./TabBar.module.css";
 
 interface TabBarProps {

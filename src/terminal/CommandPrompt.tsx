@@ -1,5 +1,4 @@
 import { type KeyboardEvent, type Ref, useId, useState } from "react";
-// @ts-expect-error CSS modules are loaded by the bundler; their types may not be configured.
 import styles from "./CommandPrompt.module.css";
 import { type Command, filterCommands, findCommand } from "./commands";
 
