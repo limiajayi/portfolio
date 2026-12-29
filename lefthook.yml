@@ -4,4 +4,5 @@ pre-commit:
         typecheck:
             run: pnpm exec tsc -b
         biome:
-            run: pnpm exec biome check .
+            glob: "*.{js,ts,jsx,tsx,json,jsonc,css}"
+            run: pnpm exec biome check --no-errors-on-unmatched --files-ignore-unknown=true {staged_files}
