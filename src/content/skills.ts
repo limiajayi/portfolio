@@ -3,12 +3,12 @@ export const skills = {
     items: [
         "TypeScript",
         "JavaScript ES6+",
-        "Python",
-        "Java",
-        "React",
+        "Git & GitHub",
         "Fastify",
         "Azure DevOps",
         "Docker",
-        "Git & GitHub",
+        "Python",
+        "Java",
+        "React",
     ],
 };

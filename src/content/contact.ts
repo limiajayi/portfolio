@@ -4,7 +4,7 @@ export interface ContactLink {
 }
 
 export const contact = {
-    intro: "Say hi",
+    intro: "Say hi:",
     links: [
         { label: "GitHub", url: "https://github.com/limiajayi" },
         {
