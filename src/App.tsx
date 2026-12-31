@@ -1,5 +1,6 @@
 import styles from "./App.module.css";
 import { ArticleView } from "./components/ArticleView/ArticleView";
+import { SolarSystem } from "./components/SolarSystem/SolarSystem";
 import { TabBar } from "./components/TabBar/TabBar";
 import { TabView } from "./components/views/TabView";
 import { CommandPrompt } from "./terminal/CommandPrompt";
@@ -42,6 +43,7 @@ function App() {
                             status: in orbit
                         </span>
                     </footer>
+                    {tabs.active !== "whoami" && <SolarSystem />}
                 </>
             ) : (
                 <section className={styles.screen}>

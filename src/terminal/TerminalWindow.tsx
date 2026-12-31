@@ -21,7 +21,7 @@ export function TerminalWindow({
                     <span />
                     <span />
                 </span>
-                <span className={styles.title}>temi-ajayi ~ portfolio</span>
+                <span className={styles.title}>temi ajayi - portfolio</span>
                 <div className={styles.modes}>
                     <button
                         type="button"
