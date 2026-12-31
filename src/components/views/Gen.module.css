@@ -28,6 +28,7 @@
 .bullets {
     margin: 0;
     padding-left: 18px;
+    list-style-type: "> ";
 }
 
 .bullets li::marker {
