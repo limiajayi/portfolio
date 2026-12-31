@@ -21,7 +21,13 @@ function App() {
                         onSelect={(id) => dispatch({ type: "open", id })}
                         onClose={(id) => dispatch({ type: "close", id })}
                     />
-                    <section className={styles.screen}>
+                    <section
+                        className={
+                            tabs.active === "whoami"
+                                ? `${styles.whoami}`
+                                : `${styles.screen}`
+                        }
+                    >
                         {tabs.active ? (
                             <TabView id={tabs.active} />
                         ) : (
