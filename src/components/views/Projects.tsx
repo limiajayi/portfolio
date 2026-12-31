@@ -40,9 +40,9 @@ export function Projects({ mode = "menu" }: { mode?: "menu" | "list" }) {
         return (
             <>
                 {fromGithub && index === 0 && (
-                    <span className={styles.tag}>current</span>
+                    <span className={styles.dim}>Current · </span>
                 )}
-                {p.language && <span className={styles.tag}>{p.language}</span>}
+                {p.language && <span className={styles.dim}>{p.language}</span>}
                 <p className={styles.text}>{p.description}</p>
                 {p.links.map((l) => (
                     <span key={l.url} className={styles.text}>
