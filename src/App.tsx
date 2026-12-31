@@ -38,7 +38,8 @@ function App() {
                         <span>/ commands · ←→ tabs · 1-9 jump</span>
                         <span>
                             {tabs.open.length}{" "}
-                            {tabs.open.length === 1 ? "tab" : "tabs"} open
+                            {tabs.open.length === 1 ? "tab" : "tabs"} open ·
+                            status: in orbit
                         </span>
                     </footer>
                 </>

@@ -26,7 +26,10 @@ export type TabsAction =
     | { type: "closeAll" }
     | { type: "reset" };
 
-export const initialTabs: TabsState = { open: ["whoami"], active: "whoami" };
+export const initialTabs: TabsState = {
+    open: ["whoami", "experience"],
+    active: "whoami",
+};
 
 export const TAB_LABELS: Record<TabId, string> = {
     whoami: "whoami",
