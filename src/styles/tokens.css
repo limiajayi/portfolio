@@ -1,0 +1,40 @@
+:root {
+    color-scheme: dark;
+    --bg: #242120;
+    --panel: #2b2726;
+    --fg: #d9dcc4;
+    --dim: #8f917f;
+    --accent: #ef5b48;
+    --sage: #c9d6b0;
+    --line: #4a403d;
+    --dot-red: #ff5f56;
+    --dot-yellow: #ffbd2e;
+    --dot-green: #27c93f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: radial-gradient(ellipse at 50% 0%, #3a2522 0%, var(--bg) 60%);
+    color: var(--fg);
+    font:
+        15px / 1.6 "JetBrains Mono",
+        ui-monospace,
+        Menlo,
+        Consolas,
+        monospace;
+}
+
+#root {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}

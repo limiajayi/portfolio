@@ -1,0 +1,21 @@
+.list {
+    max-width: 64ch;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.list li {
+    display: grid;
+    grid-template-columns: 28px 22px 1fr;
+    gap: 6px;
+    padding: 2px 0;
+}
+
+.done {
+    color: var(--sage);
+}
+
+.todo {
+    color: var(--accent);
+}

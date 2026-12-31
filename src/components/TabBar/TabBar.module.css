@@ -1,0 +1,43 @@
+.tabs {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 20px;
+    overflow-x: auto;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--line);
+}
+
+.label {
+    padding-right: 4px;
+    color: var(--dim);
+}
+
+.tab {
+    display: inline-flex;
+    border: 1px solid var(--line);
+}
+
+.tab button {
+    padding: 2px 8px;
+    border: 0;
+    background: none;
+    color: var(--dim);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.close {
+    padding-left: 0 !important;
+}
+
+.on {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.on button {
+    color: #1a1312;
+    font-weight: 700;
+}
